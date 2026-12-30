@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Manage menu - Hajara Special Joint</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="admin">
+  <h1>Manage menu</h1>
+  <form id="login" class="panel">
+    <label>GitHub access token<input id="token" type="password" required autocomplete="off"></label>
+    <button class="primary">Sign in</button>
+  </form>
+  <div id="editor" hidden>
+    <div class="panel">
+      <h2>Shop details</h2>
+      <label>Shop name<input data-s="name"></label>
+      <label>Tagline<input data-s="tagline"></label>
+      <label>WhatsApp number (digits only, starting 233)<input data-s="whatsapp" inputmode="numeric"></label>
+      <label>Address<textarea data-s="address"></textarea></label>
+      <label class="check"><input type="checkbox" data-s="open"> Open for orders</label>
+    </div>
+    <h2>Food</h2>
+    <div id="list"></div>
+    <button id="add">+ Add food</button>
+    <datalist id="cats"></datalist>
+    <div class="savebar"><button id="save" class="primary">Save changes</button><p id="status" role="status"></p></div>
+  </div>
+  <p><a href="index.html">View shop</a></p>
+</div>
+<script src="admin.js"></script>
+</body>
+</html>

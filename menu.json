@@ -1,0 +1,123 @@
+{
+  "settings": {
+    "name": "Hajara Special Joint",
+    "tagline": "Delicious Ghanaian dishes, freshly made and delivered fast",
+    "whatsapp": "233554245383",
+    "address": "Pogmolgo Sirigu Afrikids Road, near New Standard Water Company",
+    "open": true
+  },
+  "items": [
+    {
+      "id": "jollof-rice",
+      "name": "Jollof Rice",
+      "price": 25,
+      "category": "Main Dishes",
+      "image": "https://www.shutterstock.com/shutterstock/photos/2087420251/display_1500/stock-photo-jollof-rice-is-a-popular-rice-dish-in-west-africa-it-originated-from-senegal-and-spread-through-2087420251.jpg",
+      "available": true
+    },
+    {
+      "id": "banku-tilapia",
+      "name": "Banku & Tilapia",
+      "price": 60,
+      "category": "Main Dishes",
+      "image": "https://www.shutterstock.com/shutterstock/photos/1900270444/display_1500/stock-photo-traditional-ghanaian-cuisine-banku-with-fried-tilapia-and-hot-sauce-1900270444.jpg",
+      "available": true
+    },
+    {
+      "id": "indomie",
+      "name": "Indomie",
+      "price": 20,
+      "category": "Main Dishes",
+      "image": "https://www.shutterstock.com/shutterstock/photos/2207845973/display_1500/stock-photo-indomie-goreng-indonesian-popular-instant-fried-noodle-served-with-sunny-side-egg-tomato-2207845973.jpg",
+      "available": true
+    },
+    {
+      "id": "spaghetti-with-jollof",
+      "name": "Spaghetti with Jollof",
+      "price": 30,
+      "category": "Main Dishes",
+      "image": "https://t4.ftcdn.net/jpg/16/98/80/07/240_F_1698800767_2AsDVMzLR0eyirRX18Jx8TzK1z25bHDy.jpg",
+      "available": true
+    },
+    {
+      "id": "fried-rice",
+      "name": "Fried Rice",
+      "price": 25,
+      "category": "Main Dishes",
+      "image": "https://www.shutterstock.com/shutterstock/photos/2437204119/display_1500/stock-photo-a-mixed-nigeria-cuisine-served-at-a-party-2437204119.jpg",
+      "available": true
+    },
+    {
+      "id": "chicken",
+      "name": "Chicken",
+      "price": 10,
+      "category": "Extras",
+      "image": "https://www.shutterstock.com/shutterstock/photos/2593326591/display_1500/stock-photo-delicious-korean-fried-chicken-cuisine-2593326591.jpg",
+      "available": true
+    },
+    {
+      "id": "sausage",
+      "name": "Sausage",
+      "price": 3,
+      "category": "Extras",
+      "image": "https://www.shutterstock.com/shutterstock/photos/1929945932/display_1500/stock-photo-small-grilled-sausages-with-tomatoes-1929945932.jpg",
+      "available": true
+    },
+    {
+      "id": "gizzard",
+      "name": "Gizzard",
+      "price": 3,
+      "category": "Extras",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZGHqS3EL5tA7b0r5jN1-Lvc9iGLF2MJkt6g&s",
+      "available": true
+    },
+    {
+      "id": "egg",
+      "name": "Egg",
+      "price": 4,
+      "category": "Extras",
+      "image": "https://media.istockphoto.com/id/1356240873/photo/closeup-macro-of-pasture-raised-farm-fresh-dozen-brown-eggs-store-bought-from-farmer-in.jpg?s=612x612&w=0&k=20&c=UFRlOU6tQBq5HVyQK_yhd3czoQlkifzdg10BsHJhGuk=",
+      "available": true
+    },
+    {
+      "id": "vegetables",
+      "name": "Vegetables",
+      "price": 7,
+      "category": "Extras",
+      "image": "https://media.gettyimages.com/id/185125045/photo/chopped-mixed-raw-vegetable-background.jpg?s=612x612&w=gi&k=20&c=_1crhSo8KFd6WZFtb1nQRkohFlotNSGL8eOaTgwovZg=",
+      "available": true
+    },
+    {
+      "id": "sobolo",
+      "name": "Sobolo",
+      "price": 10,
+      "category": "Drinks",
+      "image": "https://www.shutterstock.com/shutterstock/photos/2586520171/display_1500/stock-photo-bottles-of-frozen-hibiscus-leaf-drink-on-white-background-homemade-bottled-and-chilled-sobolo-2586520171.jpg",
+      "available": true
+    },
+    {
+      "id": "ice-kenkey",
+      "name": "Ice Kenkey",
+      "price": 15,
+      "category": "Drinks",
+      "image": "https://kofcityonlinemarket.com/storage/product_images/2n8dOjROBL7ENXPxFKPKQsavZm3YA2nJ2m1JRi4k.png",
+      "available": true
+    },
+    {
+      "id": "brukina",
+      "name": "Brukina",
+      "price": 20,
+      "category": "Drinks",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9dMuCiI7efZ8WbxCYkdCIHSel19QLzHixVA&s",
+      "available": true
+    },
+    {
+      "id": "asaana",
+      "name": "Asaana",
+      "price": 30,
+      "category": "Drinks",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf1KBLvgQdiLeAYOl7hvnx9sq6Zmk5_gCVlg&s",
+      "available": true
+    }
+  ]
+}
