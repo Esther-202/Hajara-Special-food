@@ -26,6 +26,8 @@ async function load() {
   const file = await api("menu.json");
   sha = file.sha;
   data = JSON.parse(fromBase64(file.content));
+  data.slides ||= [];
+  data.offer ||= { active: false, label: "Special offer", title: "", percent: 0, image: "" };
   document.querySelectorAll("[data-s]").forEach(input => {
     const key = input.dataset.s, prop = input.type === "checkbox" ? "checked" : "value";
     input[prop] = data.settings[key];
@@ -38,7 +40,7 @@ async function load() {
 
 function field(item, key, label, props = {}) {
   const input = el("input", { value: item[key], ...props });
-  input.oninput = () => { item[key] = key === "price" ? Number(input.value) : input.value; touch(); };
+  input.oninput = () => { item[key] = (key === "price" || key === "percent") ? Number(input.value) : input.value; touch(); };
   return el("label", {}, label, input);
 }
 
@@ -59,7 +61,29 @@ async function upload(file, item) {
   } catch (err) { say("Photo failed: " + err.message); }
 }
 
+function photoInput(target) {
+  const input = el("input", { type: "file", accept: "image/*" });
+  input.onchange = () => input.files[0] && upload(input.files[0], target);
+  return el("label", {}, target.image ? "Replace photo" : "Add photo", input);
+}
+
+function checkbox(target, key, label) {
+  const input = el("input", { type: "checkbox", checked: target[key] });
+  input.onchange = () => { target[key] = input.checked; touch(); };
+  return el("label", { className: "check" }, input, label);
+}
+
+function renderBanners() {
+  $("slides").replaceChildren(...data.slides.map((s, n) => el("div", { className: "panel" },
+    field(s, "title", "Headline"), field(s, "text", "Short text"), photoInput(s),
+    el("button", { className: "danger", textContent: "Delete slide", onclick: () => { data.slides.splice(n, 1); touch(); render(); } }))));
+  const o = data.offer;
+  $("offer").replaceChildren(checkbox(o, "active", "Show this offer"), field(o, "label", "Small heading"), field(o, "title", "Offer headline"),
+    field(o, "percent", "Percent off the whole order (0 = banner only)", { type: "number", min: 0, max: 90 }), photoInput(o));
+}
+
 function render() {
+  renderBanners();
   $("cats").replaceChildren(...[...new Set(data.items.map(i => i.category))].map(c => el("option", { value: c })));
   $("list").replaceChildren(...data.items.map((item, n) => {
     const available = el("input", { type: "checkbox", checked: item.available });
@@ -72,6 +96,8 @@ function render() {
       field(item, "name", "Food name"),
       field(item, "price", "Price (GHS)", { type: "number", min: 0, step: "0.5" }),
       category,
+      field(item, "description", "Short description", { value: item.description || "" }),
+      field(item, "badge", "Label on photo (e.g. Bestseller, optional)", { value: item.badge || "" }),
       el("label", {}, item.image ? "Replace photo" : "Add photo", photo),
       el("div", { className: "row" },
         el("label", { className: "check" }, available, "Available"),
@@ -81,6 +107,8 @@ function render() {
   }));
 }
 
+$("addSlide").onclick = () => { data.slides.push({ title: "", text: "", image: "" }); touch(); render(); };
+
 $("add").onclick = () => {
   data.items.push({ id: "item-" + Date.now(), name: "", price: 0, category: "Main Dishes", image: "", available: true });
   touch(); render();
@@ -89,6 +117,7 @@ $("add").onclick = () => {
 
 $("save").onclick = async () => {
   if (data.items.some(i => !i.name.trim() || !i.category.trim() || !(i.price > 0))) return say("Every food needs a name, a category and a price above 0.");
+  if (!(data.offer.percent >= 0 && data.offer.percent <= 90)) return say("The offer percent must be between 0 and 90.");
   data.settings.whatsapp = data.settings.whatsapp.replace(/\D/g, "");
   if (!/^233\d{9}$/.test(data.settings.whatsapp)) return say("WhatsApp number must be 233 followed by 9 digits.");
   $("save").disabled = true;

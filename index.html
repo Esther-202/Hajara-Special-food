@@ -1,156 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hajara Special Joint </title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hajara Special Joint</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>🍛 Hajara Special Joint</h1>
-    <p>Delicious Ghanaian dishes — freshly made & delivered fast!</p>
-  </header>
-  <nav>
-    <a href="cart.html" class="cart-link">🛒 View Cart</a>
-  </nav>
-
-  <main>
-    <section class="menu">
-      <h2>Our Menu</h2>
-      <div class="menu-items">
-
-        <div class="card">
-          <img src="https://www.shutterstock.com/shutterstock/photos/2087420251/display_1500/stock-photo-jollof-rice-is-a-popular-rice-dish-in-west-africa-it-originated-from-senegal-and-spread-through-2087420251.jpg" alt="Jollof Rice">
-          <h3>Jollof Rice</h3>
-          <p>GHS 25</p>
-          <button onclick="addToCart('Jollof Rice', 25)">Add to Cart</button>
-        </div>
-
-        <div class="card">
-          <img src="https://www.shutterstock.com/shutterstock/photos/1900270444/display_1500/stock-photo-traditional-ghanaian-cuisine-banku-with-fried-tilapia-and-hot-sauce-1900270444.jpg" alt="Banku & Tilapia">
-          <h3>Banku & Tilapia</h3>
-          <p>GHS 60</p>
-          <button onclick="addToCart('Banku & Tilapia', 60)">Add to Cart</button>
-        </div>
-
-        <div class="card">
-          <img src="https://www.shutterstock.com/shutterstock/photos/2207845973/display_1500/stock-photo-indomie-goreng-indonesian-popular-instant-fried-noodle-served-with-sunny-side-egg-tomato-2207845973.jpg" alt="Indomie">
-          <h3>Indomie</h3>
-          <p>GHS 20</p>
-          <button onclick="addToCart('Indomie', 20)">Add to Cart</button>
-        </div>
-
-        <div class="card">
-          <img src="https://t4.ftcdn.net/jpg/16/98/80/07/240_F_1698800767_2AsDVMzLR0eyirRX18Jx8TzK1z25bHDy.jpg" alt="Spaghetti with Jollof">
-          <h3>Spaghetti with Jollof</h3>
-          <p>GHS 30</p>
-          <button onclick="addToCart('Spaghetti with Jollof', 30)">Add to Cart</button>
-        </div>
-
-        <div class="card">
-          <img src="https://www.shutterstock.com/shutterstock/photos/2437204119/display_1500/stock-photo-a-mixed-nigeria-cuisine-served-at-a-party-2437204119.jpg" alt="Fried Rice">
-          <h3>Fried Rice</h3>
-          <p>GHS 25</p>
-          <button onclick="addToCart('Fried Rice', 25)">Add to Cart</button>
-        </div>
-
-      </div>
-    </section>
-    <section class="extra">
-      <h2>Extra</h2>
-      <div class="menu-items">
-
-        <div class="card">
-          <img src="https://www.shutterstock.com/shutterstock/photos/2593326591/display_1500/stock-photo-delicious-korean-fried-chicken-cuisine-2593326591.jpg" alt="Chicken">
-          <h3>Chicken</h3>
-          <p>GHS 10</p>
-          <button onclick="addToCart('Chicken', 10)">Add to Cart</button>
-        </div>
-
-        <div class="card">
-          <img src="https://www.shutterstock.com/shutterstock/photos/1929945932/display_1500/stock-photo-small-grilled-sausages-with-tomatoes-1929945932.jpg" alt="Sausage">
-          <h3>Sausage</h3>
-          <p>GHS 3</p>
-          <button onclick="addToCart('Sausage', 3)">Add to Cart</button>
-        </div>
-
-        <div class="card">
-          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZGHqS3EL5tA7b0r5jN1-Lvc9iGLF2MJkt6g&s" alt="Gizzard">
-          <h3>Gizzard</h3>
-          <p>GHS 3</p>
-          <button onclick="addToCart('Gizzard', 3)">Add to Cart</button>
-        </div>
-
-        <div class="card">
-          <img src="https://media.istockphoto.com/id/1356240873/photo/closeup-macro-of-pasture-raised-farm-fresh-dozen-brown-eggs-store-bought-from-farmer-in.jpg?s=612x612&w=0&k=20&c=UFRlOU6tQBq5HVyQK_yhd3czoQlkifzdg10BsHJhGuk=" alt="Egg">
-          <h3>Egg</h3>
-          <p>GHS 4</p>
-          <button onclick="addToCart('Egg', 7)">Add to Cart</button>
-        </div>
-
-        <div class="card">
-          <img src="https://media.gettyimages.com/id/185125045/photo/chopped-mixed-raw-vegetable-background.jpg?s=612x612&w=gi&k=20&c=_1crhSo8KFd6WZFtb1nQRkohFlotNSGL8eOaTgwovZg=" alt="Vegetables">
-          <h3>Vegetables</h3>
-          <p>GHS 7</p>
-          <button onclick="addToCart('Vegetables', 25)">Add to Cart</button>
-        </div>
-
-      </div>
-    </section>
-<section class="Extra Toppings">
-      <h2>Extra Toppings</h2>
-      <div class="menu-items">
-
-        <div class="card">
-          <img src="https://www.shutterstock.com/shutterstock/photos/2586520171/display_1500/stock-photo-bottles-of-frozen-hibiscus-leaf-drink-on-white-background-homemade-bottled-and-chilled-sobolo-2586520171.jpg" alt="Sobolo ">
-          <h3>Sobolo</h3>
-          <p>GHS 10</p>
-          <button onclick="addToCart('Sobolo', 10)">Add to Cart</button>
-        </div>
-
-        <div class="card">
-          <img src="https://kofcityonlinemarket.com/storage/product_images/2n8dOjROBL7ENXPxFKPKQsavZm3YA2nJ2m1JRi4k.png" alt="Ice Kenkey">
-          <h3>Ice Kenkey</h3>
-          <p>GHS 15</p>
-          <button onclick="addToCart('Ice Kenkey', 15)">Add to Cart</button>
-        </div>
-
-        <div class="card">
-          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9dMuCiI7efZ8WbxCYkdCIHSel19QLzHixVA&s" alt="Brukina">
-          <h3>Brukina</h3>
-          <p>GHS 20</p>
-          <button onclick="addToCart('Brukina', 20)">Add to Cart</button>
-        </div>
-
-        <div class="card">
-          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf1KBLvgQdiLeAYOl7hvnx9sq6Zmk5_gCVlg&s" alt="Asaana">
-          <h3>Asaana</h3>
-          <p>GHS 30</p>
-          <button onclick="addToCart('Asaana', 30)">Add to Cart</button>
-        </div>
-
-        <div class="card">
-          <img src="https://www.shutterstock.com/shutterstock/photos/2437204119/display_1500/stock-photo-a-mixed-nigeria-cuisine-served-at-a-party-2437204119.jpg" alt="Fried Rice">
-          <h3>Fried Rice</h3>
-          <p>GHS 25</p>
-          <button onclick="addToCart('Fried Rice', 25)">Add to Cart</button>
-        </div>
-
-      </div>
-      <div style="margin-top: 30px;">
-        <a href="cart.html" class="checkout-btn">🛒 view Cart</a>
-      </div>
-    </section>
-
-    
-  </main>
-
-  <footer>
-    <p>© 2025 Hajara Special Joint | Contact us on WhatsApp: <strong>+233 55 4245383</strong></p>
-    <p>Locate us at Pogmolgo Sirigu Afrikids Road <br> Near New Standard Water Company</p>
+<header class="top" id="home">
+  <a href="#info" class="icon" aria-label="Shop info">☰</a>
+  <div class="brand"><span>🌿</span><h1 id="shopName">Hajara Special Joint</h1></div>
+  <button type="button" class="icon" data-cart aria-label="View order">🛒<b id="count" hidden></b></button>
+</header>
+<div class="wrap">
+  <input id="search" type="search" placeholder="Search for food or drinks…" aria-label="Search">
+  <p id="closed" class="notice" hidden>We're closed for orders right now.</p>
+  <section id="slider" class="slider" aria-label="Highlights"><div id="track" class="track"></div><div id="dots" class="dots"></div></section>
+  <p id="tagline" class="tagline"></p>
+  <nav id="tabs" class="cats" aria-label="Categories"></nav>
+  <section id="dishes"><h2 id="heading">Our dishes</h2><main id="menu" class="grid"><p>Loading menu…</p></main></section>
+  <section id="offerBox" class="offer" hidden></section>
+  <footer id="info">
+    <p id="address"></p>
+    <p><a id="waLink" target="_blank" rel="noopener">Chat with us on WhatsApp</a></p>
+    <p>© <span id="year"></span> Hajara Special Joint</p>
   </footer>
-
-  <script src="script.js"></script>
+</div>
+<nav class="bottom" aria-label="Main">
+  <a href="#home"><span>🏠</span>Home</a>
+  <a href="#dishes"><span>🍴</span>Menu</a>
+  <button type="button" class="order" data-cart><span>🛍️</span>My order</button>
+  <a href="#info"><span>📍</span>Find us</a>
+</nav>
+<dialog id="cart">
+  <div class="row"><h2>Your order</h2><button type="button" class="ghost" id="closeCart">Close</button></div>
+  <div id="lines"></div>
+  <p class="total" id="total"></p>
+  <form id="orderForm">
+    <label>Full name<input name="name" required autocomplete="name"></label>
+    <label>Phone number<input name="phone" type="tel" required autocomplete="tel"></label>
+    <label>Delivery address<textarea name="address" required></textarea></label>
+    <label>Notes (optional)<textarea name="notes"></textarea></label>
+    <button class="primary">Send order on WhatsApp</button>
+  </form>
+</dialog>
+<script src="app.js"></script>
 </body>
 </html>
